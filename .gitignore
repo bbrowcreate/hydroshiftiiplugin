@@ -1,0 +1,17 @@
+# Local protocol research and machine-specific notes
+capture/
+HANDOFF.md
+LianLi_HydroShiftII_OLED_Screen.js
+*.pcap
+*.pcapng
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Upstream reference clone (has its own git history)
+reference/
+
+# OS noise
+Thumbs.db
+desktop.ini
